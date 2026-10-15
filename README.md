@@ -13,6 +13,10 @@ Modelica models and Python tooling for MSRR startup, frequency-response, and tra
 > setpoint evidence, drift-validation disposition) is
 > `rebaseline-evidence/psar-2026-10/`.
 
+## Published paper
+
+Chvala, O., Pathirana, V., Scherr, J., Umetani, T., and Clarno, K. Startup-to-criticality, transient dynamics, and power-dependent dynamics of a Molten Salt Research Reactor model in OpenModelica. *Annals of Nuclear Energy*, 242, 112911 (2027). https://www.sciencedirect.com/science/article/pii/S0306454926007991 (DOI: https://doi.org/10.1016/j.anucene.2026.112911). Open access (CC-BY). If you use this repository, please cite this paper.
+
 ## Repository Structure
 
 - `core/`: shared Modelica sources used by all workflows.

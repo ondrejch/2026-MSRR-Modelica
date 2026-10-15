@@ -4,7 +4,7 @@ This repository holds reduced-order dynamic models of the Molten Salt
 Research Reactor (MSRR) in OpenModelica, and the Python workflows that run
 them. There are two core models: **1R**, one lumped fuel and graphite region,
 and **9R**, nine regions in four parallel flow zones. The workflows cover the
-three analyses of the accompanying paper: the staged startup to criticality
+three analyses of the [accompanying paper](https://www.sciencedirect.com/science/article/pii/S0306454926007991): the staged startup to criticality
 and power, nonlinear step transients, and the power-dependent frequency
 response.
 
